@@ -26,7 +26,7 @@
     "days": 7
   },
   "announcements": [
-    "Grand Launch: buy a jacket, get a sweatshirt FREE",
+    "December drop: new branded jackets just in",
     "Cash on delivery all over Pakistan",
     "Free delivery on orders of Rs 1,999+",
     "New winter drop: jackets, hoodies and sweaters",
@@ -41,7 +41,6 @@
     "start": "2026-11-11T00:00:00+05:00",
     "end": "2026-11-13T23:59:59+05:00"
   },
-  "launch": {"name": "Website Grand Launch", "start": "2026-11-23T00:00:00+05:00", "end": "2026-11-29T23:59:59+05:00", "min": 1999, "kidsMax": 399, "menPrice": [599, 599], "womenMin": 1199},
   "bundle": [
     {
       "min": 2,
